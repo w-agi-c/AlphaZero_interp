@@ -1,0 +1,3 @@
+[submodule "alpha_zero"]
+	path = alpha_zero
+	url = https://github.com/michaelnny/alpha_zero.git
